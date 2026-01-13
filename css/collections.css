@@ -1,0 +1,903 @@
+/* ========================================
+   COLLECTIONS PAGE - ULTRA PREMIUM DESIGN
+   Matching Index & About Design System
+   ======================================== */
+
+/* ========================================
+   PAGE HEADER - PREMIUM GRADIENT HERO
+   ======================================== */
+
+.page-header {
+    position: relative;
+    height: 70vh;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
+    overflow: hidden;
+    margin-top: 0;
+}
+
+/* Animated Gradient Background */
+.page-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: 
+        radial-gradient(circle at 30% 50%, rgba(126, 34, 206, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 70% 50%, rgba(59, 130, 246, 0.3) 0%, transparent 50%);
+    animation: heroGradientMove 20s ease-in-out infinite;
+}
+
+@keyframes heroGradientMove {
+    0%, 100% { 
+        transform: translate(0, 0) scale(1);
+        opacity: 0.8;
+    }
+    50% { 
+        transform: translate(30px, -30px) scale(1.1);
+        opacity: 1;
+    }
+}
+
+/* Floating Particles */
+.page-header::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(2px 2px at 30% 50%, white, transparent),
+        radial-gradient(1px 1px at 70% 50%, white, transparent),
+        radial-gradient(2px 2px at 50% 20%, white, transparent);
+    background-size: 250% 250%;
+    opacity: 0.3;
+    animation: particlesFloat 18s linear infinite;
+}
+
+@keyframes particlesFloat {
+    from { background-position: 0% 0%; }
+    to { background-position: 100% 100%; }
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    max-width: 900px;
+    padding: 0 2rem;
+    animation: heroFadeIn 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes heroFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.page-title {
+    font-size: clamp(3rem, 7vw, 5rem);
+    font-weight: 900;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    letter-spacing: -0.02em;
+    position: relative;
+}
+
+.page-title::after {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+    border-radius: 2px;
+}
+
+.page-subtitle {
+    font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+    color: rgba(255, 255, 255, 0.95);
+    font-weight: 300;
+    line-height: 1.6;
+    text-shadow: 0 2px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Hero Scroll Indicator */
+.hero-scroll {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    z-index: 10;
+    animation: scrollBounce 2.5s ease-in-out infinite;
+}
+
+@keyframes scrollBounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateX(-50%) translateY(0);
+    }
+    40% {
+        transform: translateX(-50%) translateY(-12px);
+    }
+    60% {
+        transform: translateX(-50%) translateY(-6px);
+    }
+}
+
+.hero-scroll span {
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.9);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.scroll-arrow {
+    width: 26px;
+    height: 26px;
+    border-left: 3px solid rgba(255, 255, 255, 0.9);
+    border-bottom: 3px solid rgba(255, 255, 255, 0.9);
+    transform: rotate(-45deg);
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3));
+}
+
+/* ========================================
+   COLLECTIONS SECTION
+   ======================================== */
+
+.collections-section {
+    padding: 120px 0;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 50%, #f1f5f9 100%);
+    position: relative;
+}
+
+.collections-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 45px;
+    margin-top: 60px;
+}
+
+/* ========================================
+   COLLECTION INTRO - For Individual Pages
+   ======================================== */
+
+.collection-intro {
+    padding: 80px 0;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    text-align: center;
+}
+
+.collection-intro .container {
+    max-width: 900px;
+}
+
+.collection-intro p {
+    font-size: clamp(1.1rem, 2vw, 1.3rem);
+    line-height: 1.9;
+    color: #334155;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* ========================================
+   PHOTO GALLERY - For Individual Pages
+   ======================================== */
+
+.photo-gallery {
+    padding: 100px 0;
+    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+/* ========================================
+   FILTER BAR - Premium Design
+   ======================================== */
+
+.filter-bar {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+    padding: 30px 0;
+}
+
+.filter-btn {
+    padding: 14px 35px;
+    border: 2px solid transparent;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #ffffff;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1.05rem;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(30, 60, 114, 0.2);
+}
+
+.filter-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: linear-gradient(135deg, #7e22ce, #a855f7);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.5s ease;
+    z-index: -1;
+}
+
+.filter-btn:hover::before,
+.filter-btn.active::before {
+    width: 300%;
+    height: 300%;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    border-color: #a855f7;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(126, 34, 206, 0.3);
+}
+
+.filter-btn.active {
+    background: linear-gradient(135deg, #7e22ce, #a855f7);
+}
+
+/* ========================================
+   GALLERY GRID - Premium Layout
+   ======================================== */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 40px;
+}
+
+.gallery-item {
+    position: relative;
+    aspect-ratio: 4/3;
+    border-radius: 25px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 
+        0 10px 40px rgba(0, 0, 0, 0.08),
+        0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gallery-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(126, 34, 206, 0.1) 0%, rgba(59, 130, 246, 0.1) 100%);
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.gallery-item:hover::before {
+    opacity: 1;
+}
+
+.gallery-item:hover {
+    transform: translateY(-12px);
+    box-shadow: 
+        0 25px 70px rgba(0, 0, 0, 0.15),
+        0 10px 30px rgba(126, 34, 206, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    z-index: 1;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.12) rotate(1deg);
+}
+
+/* ========================================
+   GALLERY OVERLAY - Premium Effects
+   ======================================== */
+
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.95) 0%,
+        rgba(0, 0, 0, 0.6) 40%,
+        rgba(0, 0, 0, 0.3) 60%,
+        transparent 100%
+    );
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 35px;
+    z-index: 3;
+    pointer-events: none; /* Don't block clicks - let parent handle */
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.95) 0%,
+        rgba(0, 0, 0, 0.7) 45%,
+        rgba(0, 0, 0, 0.4) 65%,
+        transparent 100%
+    );
+}
+
+.gallery-info {
+    transform: translateY(0);
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    pointer-events: none; /* Text doesn't block clicks */
+}
+
+.gallery-item:hover .gallery-info {
+    transform: translateY(-10px);
+}
+
+.gallery-info h3 {
+    color: #ffffff;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    margin-bottom: 12px;
+    font-weight: 900;
+    text-shadow: 0 2px 15px rgba(0, 0, 0, 0.4);
+    letter-spacing: -0.02em;
+    position: relative;
+    display: inline-block;
+}
+
+.gallery-info h3::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #ffffff, transparent);
+    transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 2px;
+}
+
+.gallery-item:hover .gallery-info h3::after {
+    width: 100%;
+}
+
+.gallery-meta {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.gallery-description {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 15px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1) 0.1s;
+}
+
+.gallery-item:hover .gallery-description {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ========================================
+   VIEW DETAILS BUTTON - Premium Style
+   ======================================== */
+
+.btn-details {
+    display: inline-block;
+    padding: 12px 28px;
+    background: linear-gradient(135deg, #7e22ce, #a855f7);
+    color: #ffffff;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 25px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    text-decoration: none;
+    backdrop-filter: blur(10px);
+    opacity: 0;
+    transform: translateY(15px);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1) 0.15s;
+}
+
+.gallery-item:hover .btn-details {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.btn-details:hover {
+    background: linear-gradient(135deg, #a855f7, #c084fc);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(126, 34, 206, 0.4);
+}
+
+/* ========================================
+   PHOTO DETAILS - Hidden by Default
+   ======================================== */
+
+.photo-details {
+    display: none;
+    padding: 25px;
+    background: linear-gradient(135deg, rgba(30, 60, 114, 0.95), rgba(126, 34, 206, 0.95));
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    margin-top: 15px;
+    color: #ffffff;
+    line-height: 1.8;
+}
+
+.photo-details.visible {
+    display: block;
+    animation: slideDown 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.photo-details.hidden {
+    display: none;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.photo-details p {
+    margin: 10px 0;
+    font-size: 1rem;
+}
+
+.photo-details strong {
+    color: #fbbf24;
+    font-weight: 700;
+}
+
+/* ========================================
+   COLLECTION CARDS - PREMIUM DESIGN
+   ======================================== */
+
+.collection-card {
+    position: relative;
+    height: 550px;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 
+        0 15px 50px rgba(0, 0, 0, 0.08),
+        0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    display: block;
+    text-decoration: none;
+}
+
+.collection-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(126, 34, 206, 0.1) 0%, rgba(59, 130, 246, 0.1) 100%);
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.collection-card:hover::before {
+    opacity: 1;
+}
+
+.collection-card:hover {
+    transform: translateY(-18px) scale(1.02);
+    box-shadow: 
+        0 30px 80px rgba(0, 0, 0, 0.12),
+        0 15px 40px rgba(126, 34, 206, 0.15);
+}
+
+.collection-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform;
+}
+
+.collection-card:hover img {
+    transform: scale(1.15) rotate(1deg);
+}
+
+/* Collection Overlay */
+.collection-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.95) 0%,
+        rgba(0, 0, 0, 0.6) 35%,
+        rgba(0, 0, 0, 0.3) 60%,
+        transparent 100%
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 40px;
+    transition: all 0.6s ease;
+    z-index: 3;
+    pointer-events: none; /* Allow clicks to pass through */
+}
+
+.collection-card:hover .collection-overlay {
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.95) 0%,
+        rgba(0, 0, 0, 0.7) 40%,
+        rgba(0, 0, 0, 0.4) 65%,
+        transparent 100%
+    );
+}
+
+.collection-info {
+    transform: translateY(0);
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    pointer-events: none; /* Text doesn't block clicks */
+}
+
+.collection-card:hover .collection-info {
+    transform: translateY(-15px);
+}
+
+/* Collection Title */
+.collection-title {
+    color: #ffffff;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 900;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+    letter-spacing: -0.02em;
+    position: relative;
+    display: inline-block;
+}
+
+.collection-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #ffffff, transparent);
+    transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 2px;
+}
+
+.collection-card:hover .collection-title::after {
+    width: 100%;
+}
+
+/* Collection Count Badge */
+.collection-count {
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+    display: inline-block;
+    padding: 10px 24px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    letter-spacing: 0.5px;
+    transition: all 0.4s ease;
+}
+
+.collection-card:hover .collection-count {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-5px);
+}
+
+/* Collection Description */
+.collection-description {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    font-weight: 400;
+    opacity: 0;
+    transform: translateY(25px);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1) 0.1s;
+}
+
+.collection-card:hover .collection-description {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 1200px) {
+    .collections-grid {
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 40px;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 35px;
+    }
+    
+    .collection-card {
+        height: 500px;
+    }
+    
+    .gallery-item {
+        aspect-ratio: 4/3;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        height: 60vh;
+        min-height: 450px;
+    }
+    
+    .collections-section,
+    .photo-gallery {
+        padding: 80px 0;
+    }
+    
+    .collection-intro {
+        padding: 60px 0;
+    }
+    
+    .collections-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .collection-card {
+        height: 480px;
+    }
+    
+    .collection-overlay,
+    .gallery-overlay {
+        padding: 25px;
+    }
+    
+    .collection-title {
+        font-size: 2.2rem;
+    }
+    
+    .gallery-info h3 {
+        font-size: 1.8rem;
+    }
+    
+    .filter-bar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 20px 0;
+    }
+    
+    .filter-btn {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-header {
+        height: 55vh;
+        min-height: 400px;
+    }
+    
+    .page-title {
+        font-size: 2.5rem;
+    }
+    
+    .page-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .collections-section,
+    .photo-gallery {
+        padding: 60px 0;
+    }
+    
+    .collection-intro {
+        padding: 50px 0;
+    }
+    
+    .collection-intro p {
+        font-size: 1.05rem;
+        line-height: 1.7;
+    }
+    
+    .collection-card {
+        height: 420px;
+    }
+    
+    .gallery-item {
+        aspect-ratio: 3/2;
+    }
+    
+    .collection-overlay,
+    .gallery-overlay {
+        padding: 20px;
+    }
+    
+    .collection-title {
+        font-size: 1.8rem;
+        margin-bottom: 12px;
+    }
+    
+    .collection-count {
+        font-size: 1rem;
+        padding: 8px 20px;
+    }
+    
+    .collection-description,
+    .gallery-description {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+    
+    .gallery-info h3 {
+        font-size: 1.6rem;
+    }
+    
+    .gallery-meta {
+        font-size: 0.95rem;
+    }
+    
+    .filter-btn {
+        padding: 12px 28px;
+        font-size: 1rem;
+    }
+    
+    .btn-details {
+        padding: 10px 24px;
+        font-size: 0.9rem;
+    }
+}
+
+/* ========================================
+   STAGGER ANIMATIONS
+   ======================================== */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.collection-card,
+.gallery-item {
+    animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    opacity: 0;
+}
+
+/* Collection Cards Animation */
+.collection-card:nth-child(1) { animation-delay: 0.1s; }
+.collection-card:nth-child(2) { animation-delay: 0.2s; }
+.collection-card:nth-child(3) { animation-delay: 0.3s; }
+.collection-card:nth-child(4) { animation-delay: 0.4s; }
+.collection-card:nth-child(5) { animation-delay: 0.5s; }
+.collection-card:nth-child(6) { animation-delay: 0.6s; }
+.collection-card:nth-child(7) { animation-delay: 0.7s; }
+.collection-card:nth-child(8) { animation-delay: 0.8s; }
+
+/* Gallery Items Animation */
+.gallery-item:nth-child(1) { animation-delay: 0.1s; }
+.gallery-item:nth-child(2) { animation-delay: 0.15s; }
+.gallery-item:nth-child(3) { animation-delay: 0.2s; }
+.gallery-item:nth-child(4) { animation-delay: 0.25s; }
+.gallery-item:nth-child(5) { animation-delay: 0.3s; }
+.gallery-item:nth-child(6) { animation-delay: 0.35s; }
+.gallery-item:nth-child(7) { animation-delay: 0.4s; }
+.gallery-item:nth-child(8) { animation-delay: 0.45s; }
+.gallery-item:nth-child(9) { animation-delay: 0.5s; }
+.gallery-item:nth-child(10) { animation-delay: 0.55s; }
+.gallery-item:nth-child(11) { animation-delay: 0.6s; }
+.gallery-item:nth-child(12) { animation-delay: 0.65s; }
+
+/* ========================================
+   LOADING STATE
+   ======================================== */
+
+@keyframes shimmerWave {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+.loading {
+    background: linear-gradient(
+        90deg,
+        #f0f0f0 0%,
+        #e0e0e0 20%,
+        #f0f0f0 40%,
+        #f0f0f0 100%
+    );
+    background-size: 1000px 100%;
+    animation: shimmerWave 2s infinite linear;
+}
+
+/* ========================================
+   PERFORMANCE OPTIMIZATIONS
+   ======================================== */
+
+.collection-card {
+    will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

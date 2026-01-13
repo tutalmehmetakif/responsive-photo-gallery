@@ -1,0 +1,1089 @@
+/* ========================================
+   COMPARISON PAGE - ULTRA PREMIUM PROFESSIONAL DESIGN
+   Matching Index & Gallery Design System - 2025
+   Prepared by: Senior UI/UX Developer (40 years exp)
+   ======================================== */
+
+/* ========================================
+   PAGE HEADER - CINEMATIC GRADIENT HERO
+   ======================================== */
+
+.page-header {
+    position: relative;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
+    padding: 180px 0 100px;
+    margin-top: 0;
+    text-align: center;
+    color: var(--white);
+    overflow: hidden;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Animated Gradient Background - Matching Hero */
+.page-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(126, 34, 206, 0.4) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(59, 130, 246, 0.4) 0%, transparent 50%),
+        radial-gradient(circle at 40% 80%, rgba(236, 72, 153, 0.3) 0%, transparent 50%);
+    animation: headerGradientMove 20s ease-in-out infinite;
+}
+
+@keyframes headerGradientMove {
+    0%, 100% { 
+        transform: translate(0, 0) rotate(0deg);
+        opacity: 1;
+    }
+    25% { 
+        transform: translate(5%, -5%) rotate(5deg);
+        opacity: 0.8;
+    }
+    50% { 
+        transform: translate(-5%, 5%) rotate(-5deg);
+        opacity: 0.9;
+    }
+    75% { 
+        transform: translate(3%, -3%) rotate(3deg);
+        opacity: 0.85;
+    }
+}
+
+/* Floating Particles Effect - Matching Hero */
+.page-header::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(2px 2px at 20% 30%, white, transparent),
+        radial-gradient(2px 2px at 60% 70%, white, transparent),
+        radial-gradient(1px 1px at 50% 50%, white, transparent),
+        radial-gradient(1px 1px at 80% 10%, white, transparent),
+        radial-gradient(2px 2px at 90% 60%, white, transparent),
+        radial-gradient(1px 1px at 33% 50%, white, transparent),
+        radial-gradient(1px 1px at 66% 85%, white, transparent);
+    background-size: 200% 200%;
+    background-position: 0% 0%;
+    opacity: 0.4;
+    animation: particlesFloat 15s linear infinite;
+}
+
+@keyframes particlesFloat {
+    0% { background-position: 0% 0%; }
+    100% { background-position: 100% 100%; }
+}
+
+.page-header .container {
+    position: relative;
+    z-index: 10;
+}
+
+/* Page Title - Premium Typography */
+.page-title {
+    font-size: clamp(3.5rem, 8vw, 6rem);
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #ffffff 0%, #e0e7ff 50%, #c7d2fe 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 80px rgba(255, 255, 255, 0.3);
+    position: relative;
+    animation: titleGlow 3s ease-in-out infinite;
+}
+
+@keyframes titleGlow {
+    0%, 100% { 
+        filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.3));
+    }
+    50% { 
+        filter: drop-shadow(0 0 40px rgba(255, 255, 255, 0.5));
+    }
+}
+
+.page-title::after {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+    border-radius: 2px;
+    animation: lineExpand 2s ease-in-out infinite;
+}
+
+@keyframes lineExpand {
+    0%, 100% { 
+        width: 150px;
+        opacity: 0.8;
+    }
+    50% { 
+        width: 220px;
+        opacity: 1;
+    }
+}
+
+/* Page Subtitle - Elegant Typography */
+.page-subtitle {
+    font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+    font-weight: 300;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.95);
+    max-width: 700px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ========================================
+   COMPARISON INTRO - ELEGANT SECTION
+   ======================================== */
+
+.comparison-intro {
+    padding: 100px 0;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    position: relative;
+}
+
+.comparison-intro::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 200px;
+    background: linear-gradient(180deg, rgba(30, 60, 114, 0.03) 0%, transparent 100%);
+}
+
+.comparison-intro p {
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: 1.25rem;
+    line-height: 2;
+    color: #475569;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    font-weight: 400;
+}
+
+/* ========================================
+   MAIN COMPARISON SECTION - PREMIUM SLIDER
+   ======================================== */
+
+.comparison-section {
+    padding: 120px 0;
+    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 50%, #f1f5f9 100%);
+}
+
+.comparison-wrapper {
+    max-width: 1400px;
+    margin: 0 auto var(--spacing-xl);
+    background: #ffffff;
+    border-radius: 35px;
+    box-shadow: 
+        0 20px 60px rgba(0, 0, 0, 0.12),
+        0 5px 20px rgba(126, 34, 206, 0.08);
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.comparison-wrapper:hover {
+    transform: translateY(-8px);
+    box-shadow: 
+        0 30px 80px rgba(0, 0, 0, 0.15),
+        0 10px 30px rgba(126, 34, 206, 0.12);
+}
+
+/* Header Section - Premium Gradient */
+.comparison-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: linear-gradient(135deg, #3b82f6 0%, #7e22ce 100%);
+    color: #ffffff;
+    padding: 50px 40px;
+    position: relative;
+}
+
+.comparison-header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 70%;
+    background: linear-gradient(to bottom, transparent, rgba(255,255,255,0.4), transparent);
+}
+
+.photographer-label {
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.photographer-label h3 {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+.photographer-label p {
+    opacity: 0.95;
+    font-size: 1.15rem;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+}
+
+/* ========================================
+   IMAGE SLIDER - INTERACTIVE COMPARISON
+   ======================================== */
+
+.comparison-slider {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 60%; /* Optimized 5:3 aspect ratio for better image display */
+    overflow: hidden;
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    user-select: none;
+}
+
+.comparison-images {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.img-left,
+.img-right {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    pointer-events: none;
+}
+
+.img-left {
+    z-index: 2;
+    clip-path: inset(0 50% 0 0);
+}
+
+.img-right {
+    z-index: 1;
+}
+
+/* Slider Handle - Premium Design */
+.slider-handle {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(to bottom, 
+        rgba(255,255,255,0.5), 
+        rgba(255,255,255,1), 
+        rgba(255,255,255,1),
+        rgba(255,255,255,0.5));
+    cursor: ew-resize;
+    transform: translateX(-50%);
+    z-index: 10;
+    transition: none;
+    box-shadow: 
+        0 0 20px rgba(255,255,255,0.6),
+        0 0 40px rgba(59, 130, 246, 0.4);
+}
+
+.slider-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90px;
+    height: 90px;
+    background: linear-gradient(135deg, #3b82f6 0%, #7e22ce 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 
+        0 10px 40px rgba(0,0,0,0.5), 
+        0 0 0 10px rgba(255,255,255,0.3),
+        0 0 0 1px rgba(255,255,255,0.5);
+    cursor: ew-resize;
+    border: 5px solid #ffffff;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slider-button:hover {
+    transform: translate(-50%, -50%) scale(1.15);
+    box-shadow: 
+        0 15px 50px rgba(0,0,0,0.6), 
+        0 0 0 12px rgba(255,255,255,0.4),
+        0 0 0 1px rgba(255,255,255,0.6);
+}
+
+.slider-button::before,
+.slider-button::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    transition: all 0.3s ease;
+}
+
+.slider-button::before {
+    left: 24px;
+    border-width: 12px 16px 12px 0;
+    border-color: transparent #ffffff transparent transparent;
+}
+
+.slider-button::after {
+    right: 24px;
+    border-width: 12px 0 12px 16px;
+    border-color: transparent transparent transparent #ffffff;
+}
+
+.slider-button:hover::before,
+.slider-button:hover::after {
+    transform: scale(1.1);
+}
+
+/* ========================================
+   COMPARISON DETAILS - INFORMATION CARDS
+   ======================================== */
+
+.comparison-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 60px 50px;
+    gap: 50px;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.detail-left,
+.detail-right {
+    padding: 40px;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.04), rgba(126, 34, 206, 0.04));
+    border-radius: 25px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid transparent;
+}
+
+.detail-left:hover,
+.detail-right:hover {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(126, 34, 206, 0.08));
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+    border-color: rgba(59, 130, 246, 0.2);
+}
+
+.details-content h4 {
+    font-size: 1.8rem;
+    background: linear-gradient(135deg, #1e3c72 0%, #7e22ce 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 30px;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+}
+
+.details-list {
+    list-style: none;
+    margin-bottom: 30px;
+    padding: 0;
+}
+
+.details-list li {
+    padding: 18px 0;
+    color: #475569;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid rgba(226, 232, 240, 0.6);
+    font-size: 1.05rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.details-list li:last-child {
+    border-bottom: none;
+}
+
+.details-list li:hover {
+    padding-left: 10px;
+    color: #1e293b;
+}
+
+.details-list strong {
+    color: #3b82f6;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.description {
+    color: #475569;
+    line-height: 1.9;
+    font-size: 1.08rem;
+    padding: 25px;
+    background: rgba(255,255,255,0.7);
+    border-radius: 15px;
+    border-left: 5px solid #3b82f6;
+    font-weight: 400;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* ========================================
+   NAVIGATION BUTTONS - PREMIUM CONTROLS
+   ======================================== */
+
+.comparison-nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+}
+
+.nav-btn {
+    padding: 18px 50px;
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.15rem;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 
+        0 10px 30px rgba(59, 130, 246, 0.3),
+        0 0 0 0 rgba(59, 130, 246, 0.5);
+    letter-spacing: 0.5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.nav-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: linear-gradient(135deg, #7e22ce, #9333ea);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.6s ease;
+    z-index: 0;
+}
+
+.nav-btn:hover::before {
+    width: 300%;
+    height: 300%;
+}
+
+.nav-btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 
+        0 20px 50px rgba(59, 130, 246, 0.4),
+        0 0 0 8px rgba(59, 130, 246, 0.1);
+}
+
+.nav-btn span {
+    position: relative;
+    z-index: 1;
+}
+
+.nav-btn:active {
+    transform: translateY(-2px) scale(1.02);
+}
+
+.nav-btn:disabled {
+    background: linear-gradient(135deg, #94a3b8, #64748b);
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    opacity: 0.6;
+}
+
+.nav-btn:disabled:hover {
+    transform: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.nav-btn:disabled::before {
+    display: none;
+}
+
+/* ========================================
+   SIDE BY SIDE SECTION - COMPARISON PAIRS
+   ======================================== */
+
+.side-by-side {
+    padding: 120px 0;
+    background: linear-gradient(180deg, #f1f5f9 0%, #ffffff 50%, #f8fafc 100%);
+}
+
+.section-title {
+    text-align: center;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 900;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 80px;
+    position: relative;
+    letter-spacing: -0.02em;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140px;
+    height: 5px;
+    background: linear-gradient(90deg, #7e22ce, #3b82f6, #7e22ce);
+    border-radius: 3px;
+    box-shadow: 0 2px 15px rgba(126, 34, 206, 0.4);
+}
+
+.comparison-pairs {
+    display: grid;
+    gap: 120px;
+}
+
+.pair-container {
+    background: #ffffff;
+    border-radius: 35px;
+    padding: 70px 60px;
+    box-shadow: 
+        0 15px 50px rgba(0,0,0,0.08),
+        0 5px 20px rgba(0,0,0,0.05);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.pair-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, #7e22ce, #3b82f6, #7e22ce);
+    background-size: 200% 100%;
+    animation: gradientSlide 3s ease infinite;
+}
+
+@keyframes gradientSlide {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+.pair-container:hover {
+    transform: translateY(-12px);
+    box-shadow: 
+        0 25px 70px rgba(0,0,0,0.12),
+        0 10px 30px rgba(126, 34, 206, 0.15);
+}
+
+.pair-title {
+    text-align: center;
+    font-size: 2.6rem;
+    background: linear-gradient(135deg, #1e3c72 0%, #7e22ce 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 60px;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+}
+
+.pair-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 50px;
+}
+
+.pair-item {
+    position: relative;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 
+        0 10px 40px rgba(0,0,0,0.1),
+        0 2px 8px rgba(0,0,0,0.06);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    aspect-ratio: 4/3;
+    background: #1a1a1a;
+    min-height: 450px;
+}
+
+.pair-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(126, 34, 206, 0.1) 0%, rgba(59, 130, 246, 0.1) 100%);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    z-index: 1;
+}
+
+.pair-item:hover::before {
+    opacity: 1;
+}
+
+.pair-item:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 
+        0 25px 60px rgba(0,0,0,0.15),
+        0 8px 25px rgba(126, 34, 206, 0.2);
+}
+
+.pair-item img {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    object-fit: cover;
+    object-position: center center;
+    display: block;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pair-item:hover img {
+    transform: scale(1.12);
+}
+
+.pair-label {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    padding: 16px 36px;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.95), rgba(37, 99, 235, 0.95));
+    backdrop-filter: blur(10px);
+    color: #ffffff;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.3);
+    z-index: 2;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    letter-spacing: 0.3px;
+}
+
+.pair-item:hover .pair-label {
+    transform: scale(1.1);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+}
+
+.pair-description {
+    margin-top: 0;
+    text-align: center;
+    color: #475569;
+    line-height: 2;
+    font-size: 1.25rem;
+    padding: 35px 40px;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(126, 34, 206, 0.05));
+    border-radius: 20px;
+    border-left: 6px solid #3b82f6;
+    font-weight: 400;
+}
+
+/* ========================================
+   ANALYSIS SECTION - STYLE BREAKDOWN
+   ======================================== */
+
+.analysis-section {
+    padding: 120px 0;
+    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 50%, #f1f5f9 100%);
+}
+
+.analysis-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 50px;
+    margin-top: 80px;
+}
+
+.analysis-card {
+    background: #ffffff;
+    padding: 60px 45px;
+    border-radius: 30px;
+    box-shadow: 
+        0 15px 50px rgba(0,0,0,0.08),
+        0 5px 20px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.analysis-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, #3b82f6, #7e22ce, #3b82f6);
+    background-size: 200% 100%;
+    animation: gradientSlide 3s ease infinite;
+}
+
+.analysis-card::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.8s ease;
+}
+
+.analysis-card:hover::after {
+    width: 500%;
+    height: 500%;
+}
+
+.analysis-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 
+        0 25px 70px rgba(0,0,0,0.12),
+        0 10px 30px rgba(126, 34, 206, 0.15);
+}
+
+.analysis-icon {
+    font-size: 5rem;
+    margin-bottom: 30px;
+    filter: grayscale(0.2);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+}
+
+.analysis-card:hover .analysis-icon {
+    transform: scale(1.25) rotate(8deg);
+    filter: grayscale(0);
+}
+
+.analysis-card h3 {
+    font-size: 2rem;
+    background: linear-gradient(135deg, #1e3c72 0%, #7e22ce 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 25px;
+    font-weight: 900;
+    position: relative;
+    z-index: 1;
+    letter-spacing: -0.02em;
+}
+
+.analysis-card p {
+    color: #475569;
+    line-height: 1.9;
+    font-size: 1.15rem;
+    position: relative;
+    z-index: 1;
+    font-weight: 400;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE OPTIMIZATION
+   ======================================== */
+
+@media (max-width: 1200px) {
+    .comparison-wrapper {
+        max-width: 95%;
+    }
+    
+    .comparison-slider {
+        padding-bottom: 60%;
+    }
+}
+
+@media (max-width: 1024px) {
+    .comparison-slider {
+        padding-bottom: 65%;
+    }
+    
+    .pair-item {
+        aspect-ratio: 4/3;
+        min-height: 380px;
+    }
+
+    .pair-item img {
+        min-height: 380px;
+    }
+    
+    .page-title {
+        font-size: 4.5rem;
+    }
+
+    .pair-container {
+        padding: 60px 40px;
+    }
+
+    .pair-grid {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        padding: 140px 0 80px;
+        min-height: 50vh;
+    }
+
+    .page-title {
+        font-size: 3rem;
+    }
+
+    .page-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .comparison-header,
+    .comparison-details,
+    .pair-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .comparison-header::after {
+        display: none;
+    }
+    
+    .detail-left,
+    .detail-right {
+        padding: 30px;
+    }
+    
+    .comparison-slider {
+        padding-bottom: 75%;
+    }
+    
+    .comparison-nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 40px 30px;
+    }
+    
+    .nav-btn {
+        width: 100%;
+    }
+    
+    .analysis-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .section-title {
+        font-size: 2.5rem;
+    }
+    
+    .slider-button {
+        width: 75px;
+        height: 75px;
+    }
+
+    .pair-container {
+        padding: 50px 30px;
+    }
+
+    .pair-title {
+        font-size: 2.2rem;
+        margin-bottom: 40px;
+    }
+
+    .comparison-details {
+        padding: 40px 30px;
+    }
+
+    .pair-item {
+        min-height: 320px;
+        aspect-ratio: 4/3;
+    }
+
+    .pair-item img {
+        min-height: 320px;
+    }
+
+    .pair-grid {
+        margin-bottom: 30px;
+    }
+
+    .pair-description {
+        font-size: 1.15rem;
+        padding: 30px 25px;
+    }
+
+    .comparison-pairs {
+        gap: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-title {
+        font-size: 2.5rem;
+    }
+    
+    .page-header {
+        padding: 120px 0 70px;
+    }
+    
+    .comparison-slider {
+        padding-bottom: 85%;
+    }
+    
+    .slider-button {
+        width: 65px;
+        height: 65px;
+    }
+    
+    .slider-button::before {
+        left: 20px;
+        border-width: 10px 12px 10px 0;
+    }
+    
+    .slider-button::after {
+        right: 20px;
+        border-width: 10px 0 10px 12px;
+    }
+    
+    .photographer-label h3 {
+        font-size: 1.6rem;
+    }
+
+    .photographer-label p {
+        font-size: 1rem;
+    }
+    
+    .pair-container {
+        padding: 40px 20px;
+    }
+    
+    .pair-title {
+        font-size: 1.9rem;
+        margin-bottom: 30px;
+    }
+
+    .pair-label {
+        padding: 12px 28px;
+        font-size: 1rem;
+        top: 20px;
+        left: 20px;
+    }
+    
+    .comparison-details {
+        padding: 30px 20px;
+    }
+
+    .details-content h4 {
+        font-size: 1.5rem;
+    }
+
+    .analysis-icon {
+        font-size: 4rem;
+    }
+
+    .analysis-card h3 {
+        font-size: 1.7rem;
+    }
+
+    .analysis-card p {
+        font-size: 1.05rem;
+    }
+
+    .pair-item {
+        min-height: 280px;
+    }
+
+    .pair-item img {
+        min-height: 280px;
+    }
+
+    .pair-description {
+        font-size: 1.05rem;
+        padding: 25px 20px;
+    }
+
+    .comparison-pairs {
+        gap: 60px;
+    }
+}
+
+/* ========================================
+   LOADING ANIMATION - PREMIUM SHIMMER
+   ======================================== */
+
+@keyframes shimmerWave {
+    0% { background-position: -1000px 0; }
+    100% { background-position: 1000px 0; }
+}
+
+.loading {
+    background: linear-gradient(
+        90deg,
+        #f0f0f0 0%,
+        #e0e0e0 20%,
+        #f0f0f0 40%,
+        #f0f0f0 100%
+    );
+    background-size: 1000px 100%;
+    animation: shimmerWave 2s infinite linear;
+}
+
+/* ========================================
+   PERFORMANCE OPTIMIZATIONS
+   ======================================== */
+
+.pair-item,
+.analysis-card,
+.nav-btn {
+    will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

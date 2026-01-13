@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunset Photos - Two Perspectives</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/collections.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Two Perspectives</h1>
+                <p class="tagline">Two Different Perspectives</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="collections.html" class="active">Collections ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="nature.html">Nature</a></li>
+                        <li><a href="city.html">City</a></li>
+                        <li><a href="architecture.html">Architecture</a></li>
+                        <li><a href="sunset.html">Sunset</a></li>
+                        <li><a href="winter.html">Winter</a></li>
+                        <li><a href="sea.html">Sea & Lake</a></li>
+                        <li><a href="night.html">Night</a></li>
+                        <li><a href="road.html">Road & Motion</a></li>
+                    </ul>
+                </li>
+                <li><a href="gallery.html">All Gallery</a></li>
+                <li><a href="comparison.html">Comparison</a></li>
+                <li><a href="map.html">Map</a></li>
+                <li><a href="journal.html">Journal</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Sunset Photos</h1>
+            <p class="page-subtitle">The magic of golden hours</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="collection-intro">
+            <div class="container">
+                <p>The sun's farewell, the color spectacle of the sky, and the most magical moments of the day. Discover the unique beauty of sunset with the finest examples of golden hour photography.</p>
+            </div>
+        </section>
+
+        <section class="photo-gallery">
+            <div class="container">
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="emre">Emre</button>
+                    <button class="filter-btn" data-filter="mehmet">Mehmet Akif</button>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-photographer="emre" data-category="sunset">
+                        <img src="images/gunbatimiveinsanlar.jpg" alt="Fishermen">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Fishermen's Sunset</h3>
+                                <p class="gallery-meta">Emre • Sunset</p>
+                                <p class="gallery-description">Sunset and fishermen silhouettes against Istanbul's silhouette</p>
+                                <button class="btn-details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="photo-details hidden">
+                            <p><strong>Location:</strong> Istanbul Bosphorus</p>
+                            <p><strong>Date:</strong> Summer 2024</p>
+                            <p>Silhouettes of people fishing in the last light of the day</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="emre" data-category="sunset">
+                        <img src="images/denizvegunbatimi.jpg" alt="Sea Sunset">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Tranquil Waters</h3>
+                                <p class="gallery-meta">Emre • Sunset</p>
+                                <p class="gallery-description">Golden tones reflecting on calm sea</p>
+                                <button class="btn-details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="photo-details hidden">
+                            <p><strong>Location:</strong> Marmara Sea</p>
+                            <p><strong>Date:</strong> 2024</p>
+                            <p>Magnificent sunset colors reflected by the water</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="sunset">
+                        <img src="images/b.jpg" alt="Bridge Sunset">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Golden Horn Bridge</h3>
+                                <p class="gallery-meta">Mehmet Akif • Sunset</p>
+                                <p class="gallery-description">Bridge and mosque silhouette under dramatic clouds</p>
+                                <button class="btn-details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="photo-details hidden">
+                            <p><strong>Location:</strong> Golden Horn, Istanbul</p>
+                            <p><strong>Date:</strong> 2024</p>
+                            <p>Sunset meeting with bridge and historical structures</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="sunset">
+                        <img src="images/c.jpg" alt="City Sunset">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Istanbul Silhouette</h3>
+                                <p class="gallery-meta">Mehmet Akif • Sunset</p>
+                                <p class="gallery-description">Bosphorus bridge and city silhouette</p>
+                                <button class="btn-details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="photo-details hidden">
+                            <p><strong>Location:</strong> Istanbul Bosphorus</p>
+                            <p><strong>Date:</strong> 2024</p>
+                            <p>Bosphorus's fascinating landscape in golden tones</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="sunset">
+                        <img src="images/d.jpg" alt="Harbor Sunset">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Evening at the Harbor</h3>
+                                <p class="gallery-meta">Mehmet Akif • Sunset</p>
+                                <p class="gallery-description">Fishing boats and sunset</p>
+                                <button class="btn-details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="photo-details hidden">
+                            <p><strong>Location:</strong> Fishing Harbor</p>
+                            <p><strong>Date:</strong> 2024</p>
+                            <p>Boats at the harbor meeting with sunset</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="sunset">
+    <img src="images/newsunset.jpeg" alt="Dramatic Sunset">
+    <div class="gallery-overlay">
+        <div class="gallery-info">
+            <h3>Coastal Sunset</h3>
+            <p class="gallery-meta">Mehmet Akif • Sunset</p>
+            <p class="gallery-description">Dramatic clouds and golden hour by the sea</p>
+            <button class="btn-details">View Details</button>
+        </div>
+    </div>
+    <div class="photo-details hidden">
+        <p><strong>Location:</strong> Black Sea Coast</p>
+        <p><strong>Date:</strong> 2024</p>
+        <p>Spectacular sunset with layered clouds</p>
+    </div>
+</div>
+
+<div class="gallery-item" data-photographer="mehmet" data-category="sunset">
+    <img src="images/bridgeandbird.jpeg" alt="Bridge Silhouette">
+    <div class="gallery-overlay">
+        <div class="gallery-info">
+            <h3>Bridge and Bird</h3>
+            <p class="gallery-meta">Mehmet Akif • Sunset</p>
+            <p class="gallery-description">Suspension bridge with bird silhouette at sunset</p>
+            <button class="btn-details">View Details</button>
+        </div>
+    </div>
+    <div class="photo-details hidden">
+        <p><strong>Location:</strong> Bosphorus</p>
+        <p><strong>Date:</strong> 2024</p>
+        <p>Iconic bridge captured during golden hour</p>
+    </div>
+</div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="sunset">
+                        <img src="images/l.jpg" alt="FSM Bridge">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Bridge Evening</h3>
+                                <p class="gallery-meta">Mehmet Akif • Sunset</p>
+                                <p class="gallery-description">FSM Bridge and sunset</p>
+                                <button class="btn-details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="photo-details hidden">
+                            <p><strong>Location:</strong> FSM Bridge</p>
+                            <p><strong>Date:</strong> 2024</p>
+                            <p>One of Istanbul's symbolic structures at sunset</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="sunset">
+                        <img src="images/v.jpg" alt="Hilltop Sunset">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Above the City</h3>
+                                <p class="gallery-meta">Mehmet Akif • Sunset</p>
+                                <p class="gallery-description">City view from above and sunset</p>
+                                <button class="btn-details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="photo-details hidden">
+                            <p><strong>Location:</strong> Black Sea Coastal City</p>
+                            <p><strong>Date:</strong> 2024</p>
+                            <p>Panoramic sunset view of the city from a hilltop</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Two Perspectives</h3>
+                    <p>Web Design Final Project</p>
+                    <p>© 2025 Emre & Mehmet Akif Tutal</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Collections</h4>
+                    <ul>
+                        <li><a href="nature.html">Nature</a></li>
+                        <li><a href="city.html">City</a></li>
+                        <li><a href="architecture.html">Architecture</a></li>
+                        <li><a href="sunset.html">Sunset</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="journal.html">Project Journal</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+        <script src="js/lightbox.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

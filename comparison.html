@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags - SEO & Performance -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Compare photography styles of Yunus Emre Köybaşı and Mehmet Akif Tutal. Discover how two photographers capture the same themes through different perspectives.">
+    <meta name="keywords" content="photography comparison, side by side, two perspectives, photographer styles">
+    <meta name="author" content="Yunus Emre Köybaşı & Mehmet Akif Tutal">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Photography Comparison - Two Perspectives">
+    <meta property="og:description" content="See the same themes through different lenses">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="css/global.css" as="style">
+    <link rel="preload" href="css/comparison.css" as="style">
+    
+    <title>Comparison - Two Perspectives | Photography Style Analysis</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/comparison.css">
+</head>
+
+<body>
+    <!-- Skip to main content - Accessibility -->
+    <a href="#main-content" class="skip-to-main" style="position: absolute; left: -9999px; z-index: 999; padding: 1em; background: #000; color: #fff; text-decoration: none;">Skip to comparison</a>
+
+    <!-- ========================================
+         NAVIGATION BAR - PREMIUM DESIGN
+         ======================================== -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Two Perspectives</h1>
+                <p class="tagline">Two Different Perspectives</p>
+            </div>
+            <ul class="nav-menu" role="menubar">
+                <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" role="menuitem">About Us</a></li>
+                <li class="dropdown" role="none">
+                    <a href="collections.html" role="menuitem" aria-haspopup="true">Collections ▾</a>
+                    <ul class="dropdown-menu" role="menu">
+                        <li role="none"><a href="nature.html" role="menuitem">Nature</a></li>
+                        <li role="none"><a href="city.html" role="menuitem">City</a></li>
+                        <li role="none"><a href="architecture.html" role="menuitem">Architecture</a></li>
+                        <li role="none"><a href="sunset.html" role="menuitem">Sunset</a></li>
+                        <li role="none"><a href="winter.html" role="menuitem">Winter</a></li>
+                        <li role="none"><a href="sea.html" role="menuitem">Sea & Lake</a></li>
+                        <li role="none"><a href="night.html" role="menuitem">Night</a></li>
+                        <li role="none"><a href="road.html" role="menuitem">Road & Motion</a></li>
+                    </ul>
+                </li>
+                <li role="none"><a href="gallery.html" role="menuitem">Full Gallery</a></li>
+                <li role="none"><a href="comparison.html" class="active" role="menuitem" aria-current="page">Comparison</a></li>
+                <li role="none"><a href="map.html" role="menuitem">Map</a></li>
+                <li role="none"><a href="journal.html" role="menuitem">Journal</a></li>
+                <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========================================
+         PAGE HEADER - CINEMATIC HERO
+         ======================================== -->
+    <header class="page-header" role="banner">
+        <div class="container">
+            <h1 class="page-title">Two Perspectives</h1>
+            <p class="page-subtitle">Seeing the same themes through different eyes</p>
+        </div>
+    </header>
+
+    <!-- ========================================
+         MAIN CONTENT
+         ======================================== -->
+    <main id="main-content">
+        
+        <!-- ========================================
+             COMPARISON INTRO - ELEGANT DESCRIPTION
+             ======================================== -->
+        <section class="comparison-intro" aria-labelledby="intro-title">
+            <div class="container">
+                <h2 id="intro-title" style="position: absolute; left: -9999px;">Introduction</h2>
+                <p>Every photographer has their own unique perspective. In this section, discover how Yunus Emre and Mehmet Akif interpret similar themes in different ways. You can compare the two perspectives by sliding left and right.</p>
+            </div>
+        </section>
+
+        <!-- ========================================
+             INTERACTIVE COMPARISON SLIDER
+             ======================================== -->
+        <section class="comparison-section" aria-labelledby="comparison-title">
+            <div class="container">
+                <h2 id="comparison-title" style="position: absolute; left: -9999px;">Interactive Photo Comparison</h2>
+                
+                <div class="comparison-wrapper">
+                    <!-- Photographer Labels -->
+                    <div class="comparison-header">
+                        <div class="photographer-label left">
+                            <h3>Yunus Emre</h3>
+                            <p>Natural Light Specialist</p>
+                        </div>
+                        <div class="photographer-label right">
+                            <h3>Mehmet Akif Tutal</h3>
+                            <p>Landscape Photographer</p>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Slider -->
+                    <div class="comparison-slider" role="region" aria-label="Photo comparison slider">
+                        <div class="comparison-images">
+                            <img src="images/denizvegunbatimi.jpg" 
+                                 alt="Emre's sunset over the sea" 
+                                 class="img-left"
+                                 loading="lazy">
+                            <img src="images/b.jpg" 
+                                 alt="Mehmet Akif's Golden Horn Bridge sunset" 
+                                 class="img-right"
+                                 loading="lazy">
+                        </div>
+                        <div class="slider-handle" role="slider" 
+                             aria-label="Comparison slider" 
+                             aria-valuemin="0" 
+                             aria-valuemax="100" 
+                             aria-valuenow="50"
+                             tabindex="0">
+                            <div class="slider-button"></div>
+                        </div>
+                    </div>
+
+                    <!-- Photo Details -->
+                    <div class="comparison-details">
+                        <div class="detail-left">
+                            <div class="details-content">
+                                <h4>Sunset Over Water</h4>
+                                <ul class="details-list">
+                                    <li><strong>Location:</strong> <span>Istanbul Bosphorus</span></li>
+                                    <li><strong>Technique:</strong> <span>Natural Light, Golden Hour</span></li>
+                                    <li><strong>Focus:</strong> <span>Sea & Sky</span></li>
+                                </ul>
+                                <p class="description">A serene sunset captured over the calm waters, with warm golden tones reflecting beautifully on the sea's surface.</p>
+                            </div>
+                        </div>
+                        <div class="detail-right">
+                            <div class="details-content">
+                                <h4>Urban Sunset</h4>
+                                <ul class="details-list">
+                                    <li><strong>Location:</strong> <span>Golden Horn Bridge</span></li>
+                                    <li><strong>Technique:</strong> <span>Long Exposure, Warm Tones</span></li>
+                                    <li><strong>Focus:</strong> <span>Bridge Architecture</span></li>
+                                </ul>
+                                <p class="description">The magnificent Golden Horn Bridge silhouetted against a dramatic sunset sky, blending urban architecture with natural beauty.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <div class="comparison-nav">
+                        <button class="nav-btn prev" aria-label="Previous comparison">
+                            <span>← Previous</span>
+                        </button>
+                        <button class="nav-btn next" aria-label="Next comparison">
+                            <span>Next →</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SIDE BY SIDE COMPARISON SECTION
+             ======================================== -->
+        <section class="side-by-side" aria-labelledby="side-by-side-title">
+            <div class="container">
+                <h2 id="side-by-side-title" class="section-title">Side-by-Side Comparison</h2>
+                
+                <div class="comparison-pairs">
+                    <!-- Pair 1: Winter Landscape -->
+                    <article class="pair-container">
+                        <h3 class="pair-title">Winter Landscape</h3>
+                        <div class="pair-grid">
+                            <div class="pair-item">
+                                <img src="images/karlicamagaci.jpg" 
+                                     alt="Emre's winter landscape with snowy pine tree and pink sky" 
+                                     loading="lazy"
+                                     width="800"
+                                     height="600">
+                                <span class="pair-label">Yunus Emre</span>
+                            </div>
+                            <div class="pair-item">
+                                <img src="images/gunbatimikaragac.jpg" 
+                                     alt="Emre's winter night scene with silhouetted tree" 
+                                     loading="lazy"
+                                     width="800"
+                                     height="600">
+                                <span class="pair-label">Yunus Emre</span>
+                            </div>
+                        </div>
+                        <p class="pair-description">Winter photos taken at two different time periods. One is fascinating with pink sky, the other with night lighting.</p>
+                    </article>
+
+                    <!-- Pair 2: Nature and Water -->
+                    <article class="pair-container">
+                        <h3 class="pair-title">Nature and Water</h3>
+                        <div class="pair-grid">
+                            <div class="pair-item">
+                                <img src="images/golveagac.jpg" 
+                                     alt="Emre's peaceful lake view with lone tree reflection" 
+                                     loading="lazy"
+                                     width="800"
+                                     height="600">
+                                <span class="pair-label">Yunus Emre</span>
+                            </div>
+                            <div class="pair-item">
+                                <img src="images/r.jpg" 
+                                     alt="Mehmet Akif's silent lake surrounded by nature" 
+                                     loading="lazy"
+                                     width="800"
+                                     height="600">
+                                <span class="pair-label">Mehmet Akif</span>
+                            </div>
+                        </div>
+                        <p class="pair-description">Both photographers' passion for lake views. Different regions, same peace.</p>
+                    </article>
+
+                    <!-- Pair 3: Architectural Details -->
+                    <article class="pair-container">
+                        <h3 class="pair-title">Architectural Details</h3>
+                        <div class="pair-grid">
+                            <div class="pair-item">
+                                <img src="images/cami.jpg" 
+                                     alt="Emre's modern illuminated mosque architecture" 
+                                     loading="lazy"
+                                     width="800"
+                                     height="600">
+                                <span class="pair-label">Yunus Emre</span>
+                            </div>
+                            <div class="pair-item">
+                                <img src="images/sinagog.jpg" 
+                                     alt="Mehmet Akif's historic church interior" 
+                                     loading="lazy"
+                                     width="800"
+                                     height="600">
+                                <span class="pair-label">Mehmet Akif</span>
+                            </div>
+                        </div>
+                        <p class="pair-description">Architecture of different places of worship. Both reflect the beauty of historical and religious structures.</p>
+                    </article>
+
+                    <!-- Pair 4: Coastal Views -->
+                    <article class="pair-container">
+                        <h3 class="pair-title">Coastal Views</h3>
+                        <div class="pair-grid">
+                            <div class="pair-item">
+                                <img src="images/denizgemidag.jpg" 
+                                     alt="Emre's boat tour on Mediterranean with mountains" 
+                                     loading="lazy"
+                                     width="800"
+                                     height="600">
+                                <span class="pair-label">Yunus Emre</span>
+                            </div>
+                            <div class="pair-item">
+                                <img src="images/k.jpg" 
+                                     alt="Mehmet Akif's Black Sea coast beach view" 
+                                     loading="lazy"
+                                     width="800"
+                                     height="600">
+                                <span class="pair-label">Mehmet Akif</span>
+                            </div>
+                        </div>
+                        <p class="pair-description">Two different seas, two different moods. Mediterranean's turquoise and Black Sea's dramatic beauty.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             STYLE ANALYSIS SECTION
+             ======================================== -->
+        <section class="analysis-section" aria-labelledby="analysis-title">
+            <div class="container">
+                <h2 id="analysis-title" class="section-title">Style Analysis</h2>
+                
+                <div class="analysis-grid">
+                    <!-- Analysis Card 1 -->
+                    <article class="analysis-card">
+                        <div class="analysis-icon" aria-hidden="true">🎨</div>
+                        <h3>Composition</h3>
+                        <p>While Yunus Emre captures shots where human element is prominent, Mehmet Akif emphasizes the grandeur of nature and architecture.</p>
+                    </article>
+
+                    <!-- Analysis Card 2 -->
+                    <article class="analysis-card">
+                        <div class="analysis-icon" aria-hidden="true">💡</div>
+                        <h3>Light Usage</h3>
+                        <p>Both photographers skillfully use natural light. They prefer golden hour and blue hour periods.</p>
+                    </article>
+
+                    <!-- Analysis Card 3 -->
+                    <article class="analysis-card">
+                        <div class="analysis-icon" aria-hidden="true">🌈</div>
+                        <h3>Color Palette</h3>
+                        <p>Warm tones are favorites of both photographers. Orange and pink tones dominate in sunset shots.</p>
+                    </article>
+
+                    <!-- Analysis Card 4 -->
+                    <article class="analysis-card">
+                        <div class="analysis-icon" aria-hidden="true">📐</div>
+                        <h3>Perspective</h3>
+                        <p>While Yunus Emre shoots from eye level, Mehmet Akif prefers panoramic views from high angles.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- ========================================
+         FOOTER - SITE INFORMATION
+         ======================================== -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Two Perspectives</h3>
+                    <p>Web Design Final Project</p>
+                    <p>&copy; 2025 Emre & Mehmet Akif Tutal</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Collections</h4>
+                    <ul>
+                        <li><a href="nature.html">Nature</a></li>
+                        <li><a href="city.html">City</a></li>
+                        <li><a href="architecture.html">Architecture</a></li>
+                        <li><a href="sunset.html">Sunset</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="journal.html">Project Journal</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/comparison.js"></script>
+</body>
+</html>

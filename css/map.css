@@ -1,0 +1,751 @@
+/* ========================================
+   MAP PAGE - ULTRA PREMIUM PROFESSIONAL DESIGN
+   Matching Index, Gallery & Comparison Design System - 2025
+   Prepared by: Senior UI/UX Developer (40 years exp)
+   ======================================== */
+
+/* ========================================
+   PAGE HEADER - CINEMATIC GRADIENT HERO
+   ======================================== */
+
+.page-header {
+    position: relative;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
+    padding: 180px 0 100px;
+    margin-top: 0;
+    text-align: center;
+    color: var(--white);
+    overflow: hidden;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Animated Gradient Background - Matching Hero */
+.page-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(126, 34, 206, 0.4) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(59, 130, 246, 0.4) 0%, transparent 50%),
+        radial-gradient(circle at 40% 80%, rgba(236, 72, 153, 0.3) 0%, transparent 50%);
+    animation: headerGradientMove 20s ease-in-out infinite;
+}
+
+@keyframes headerGradientMove {
+    0%, 100% { 
+        transform: translate(0, 0) rotate(0deg);
+        opacity: 1;
+    }
+    25% { 
+        transform: translate(5%, -5%) rotate(5deg);
+        opacity: 0.8;
+    }
+    50% { 
+        transform: translate(-5%, 5%) rotate(-5deg);
+        opacity: 0.9;
+    }
+    75% { 
+        transform: translate(3%, -3%) rotate(3deg);
+        opacity: 0.85;
+    }
+}
+
+/* Floating Particles Effect - Matching Hero */
+.page-header::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(2px 2px at 20% 30%, white, transparent),
+        radial-gradient(2px 2px at 60% 70%, white, transparent),
+        radial-gradient(1px 1px at 50% 50%, white, transparent),
+        radial-gradient(1px 1px at 80% 10%, white, transparent),
+        radial-gradient(2px 2px at 90% 60%, white, transparent),
+        radial-gradient(1px 1px at 33% 50%, white, transparent),
+        radial-gradient(1px 1px at 66% 85%, white, transparent);
+    background-size: 200% 200%;
+    background-position: 0% 0%;
+    opacity: 0.4;
+    animation: particlesFloat 15s linear infinite;
+}
+
+@keyframes particlesFloat {
+    0% { background-position: 0% 0%; }
+    100% { background-position: 100% 100%; }
+}
+
+.page-header .container {
+    position: relative;
+    z-index: 10;
+}
+
+/* Page Title - Premium Typography */
+.page-title {
+    font-size: clamp(3.5rem, 8vw, 6rem);
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #ffffff 0%, #e0e7ff 50%, #c7d2fe 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 80px rgba(255, 255, 255, 0.3);
+    position: relative;
+    animation: titleGlow 3s ease-in-out infinite;
+}
+
+@keyframes titleGlow {
+    0%, 100% { 
+        filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.3));
+    }
+    50% { 
+        filter: drop-shadow(0 0 40px rgba(255, 255, 255, 0.5));
+    }
+}
+
+.page-title::after {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+    border-radius: 2px;
+    animation: lineExpand 2s ease-in-out infinite;
+}
+
+@keyframes lineExpand {
+    0%, 100% { 
+        width: 150px;
+        opacity: 0.8;
+    }
+    50% { 
+        width: 220px;
+        opacity: 1;
+    }
+}
+
+/* Page Subtitle - Elegant Typography */
+.page-subtitle {
+    font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+    font-weight: 300;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.95);
+    max-width: 700px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ========================================
+   LOCATIONS INTRO - ELEGANT SECTION
+   ======================================== */
+
+.locations-intro {
+    padding: 100px 0;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    position: relative;
+}
+
+.locations-intro::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 200px;
+    background: linear-gradient(180deg, rgba(30, 60, 114, 0.03) 0%, transparent 100%);
+}
+
+.locations-intro p {
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: 1.25rem;
+    line-height: 2;
+    color: #475569;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    font-weight: 400;
+}
+
+/* ========================================
+   LOCATIONS LIST - PREMIUM GRID
+   ======================================== */
+
+.locations-list {
+    padding: 120px 0;
+    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 50%, #f1f5f9 100%);
+}
+
+.section-title {
+    text-align: center;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 900;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 80px;
+    position: relative;
+    letter-spacing: -0.02em;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140px;
+    height: 5px;
+    background: linear-gradient(90deg, #7e22ce, #3b82f6, #7e22ce);
+    border-radius: 3px;
+    box-shadow: 0 2px 15px rgba(126, 34, 206, 0.4);
+}
+
+.locations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: var(--spacing-xl);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ========================================
+   LOCATION CARDS - PREMIUM DESIGN
+   ======================================== */
+
+.location-card {
+    background: #ffffff;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 
+        0 15px 50px rgba(0,0,0,0.08),
+        0 5px 20px rgba(0,0,0,0.05);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.location-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, #7e22ce, #3b82f6, #7e22ce);
+    background-size: 200% 100%;
+    animation: gradientSlide 3s ease infinite;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+@keyframes gradientSlide {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+.location-card:hover::before {
+    opacity: 1;
+}
+
+.location-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 
+        0 25px 70px rgba(0,0,0,0.12),
+        0 10px 30px rgba(126, 34, 206, 0.15);
+}
+
+.location-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    display: block;
+}
+
+.location-card:hover img {
+    transform: scale(1.12);
+}
+
+.location-content {
+    padding: 35px 30px;
+}
+
+.location-name {
+    font-size: 1.8rem;
+    background: linear-gradient(135deg, #1e3c72 0%, #7e22ce 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: var(--spacing-sm);
+    font-weight: 900;
+    letter-spacing: -0.02em;
+}
+
+.location-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+    padding-bottom: var(--spacing-sm);
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.photo-count {
+    font-weight: 700;
+    color: #3b82f6;
+    font-size: 1.05rem;
+    padding: 6px 16px;
+    background: rgba(59, 130, 246, 0.1);
+    border-radius: 20px;
+}
+
+.location-meta span:last-child {
+    color: #64748b;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.location-description {
+    color: #475569;
+    line-height: 1.9;
+    margin-bottom: var(--spacing-md);
+    font-size: 1.05rem;
+    font-weight: 400;
+}
+
+.location-photographers {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.photographer-tag {
+    padding: 10px 22px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    letter-spacing: 0.3px;
+}
+
+.photographer-tag:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+.photographer-tag.emre {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+.photographer-tag.mehmet {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+}
+
+/* ========================================
+   MAP STATISTICS - PREMIUM CARDS
+   ======================================== */
+
+.map-statistics {
+    padding: 120px 0;
+    background: linear-gradient(180deg, #f1f5f9 0%, #ffffff 50%, #f8fafc 100%);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-xl);
+    max-width: 1200px;
+    margin: var(--spacing-xl) auto 0;
+}
+
+.stat-card {
+    background: linear-gradient(135deg, #3b82f6 0%, #7e22ce 100%);
+    padding: 60px 40px;
+    border-radius: 30px;
+    text-align: center;
+    color: #ffffff;
+    box-shadow: 
+        0 15px 50px rgba(59, 130, 246, 0.3),
+        0 5px 20px rgba(126, 34, 206, 0.2);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.8s ease;
+}
+
+.stat-card:hover::before {
+    width: 500%;
+    height: 500%;
+}
+
+.stat-card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 
+        0 25px 70px rgba(59, 130, 246, 0.4),
+        0 10px 30px rgba(126, 34, 206, 0.3);
+}
+
+.stat-icon {
+    font-size: 5rem;
+    margin-bottom: var(--spacing-md);
+    filter: drop-shadow(0 4px 15px rgba(0,0,0,0.2));
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    z-index: 1;
+}
+
+.stat-card:hover .stat-icon {
+    transform: scale(1.2) rotate(5deg);
+}
+
+.stat-number {
+    font-size: 5rem;
+    font-weight: 900;
+    margin-bottom: var(--spacing-sm);
+    text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    position: relative;
+    z-index: 1;
+    letter-spacing: -0.02em;
+}
+
+.stat-label {
+    font-size: 1.2rem;
+    opacity: 0.95;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+}
+
+/* ========================================
+   LIGHTBOX - PREMIUM IMAGE VIEWER
+   ======================================== */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.96);
+    backdrop-filter: blur(10px);
+    z-index: 10000;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    padding: 20px;
+}
+
+.lightbox.active {
+    display: flex;
+    opacity: 1;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.lightbox-content {
+    position: relative;
+    max-width: 90vw;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: lightboxZoom 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes lightboxZoom {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.lightbox-content img {
+    max-width: 100%;
+    max-height: 80vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 20px;
+    box-shadow: 
+        0 30px 100px rgba(0, 0, 0, 0.7),
+        0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+
+.lightbox-close {
+    position: absolute;
+    top: -60px;
+    right: 0;
+    color: #ffffff;
+    font-size: 45px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.2);
+    user-select: none;
+}
+
+.lightbox-close:hover {
+    background: rgba(255,255,255,0.2);
+    transform: rotate(90deg) scale(1.1);
+}
+
+.lightbox-caption {
+    position: absolute;
+    bottom: -70px;
+    left: 0;
+    right: 0;
+    color: #ffffff;
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 600;
+    padding: 15px;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE OPTIMIZATION
+   ======================================== */
+
+@media (max-width: 1200px) {
+    .locations-grid {
+        grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        padding: 140px 0 80px;
+        min-height: 50vh;
+    }
+
+    .page-title {
+        font-size: 3rem;
+    }
+
+    .page-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .locations-intro {
+        padding: 80px 0;
+    }
+
+    .locations-intro p {
+        font-size: 1.15rem;
+    }
+
+    .locations-list {
+        padding: 100px 0;
+    }
+
+    .section-title {
+        font-size: 2.5rem;
+        margin-bottom: 60px;
+    }
+
+    .locations-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    .location-card img {
+        height: 300px;
+    }
+
+    .location-content {
+        padding: 30px 25px;
+    }
+
+    .location-name {
+        font-size: 1.6rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-lg);
+    }
+
+    .stat-card {
+        padding: 50px 30px;
+    }
+
+    .stat-icon {
+        font-size: 4rem;
+    }
+
+    .stat-number {
+        font-size: 4rem;
+    }
+
+    .stat-label {
+        font-size: 1.1rem;
+    }
+
+    .map-statistics {
+        padding: 100px 0;
+    }
+
+    .lightbox-close {
+        top: -50px;
+        font-size: 35px;
+        width: 45px;
+        height: 45px;
+    }
+
+    .lightbox-caption {
+        bottom: -60px;
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-title {
+        font-size: 2.5rem;
+    }
+
+    .page-subtitle {
+        font-size: 1rem;
+    }
+
+    .page-header {
+        padding: 120px 0 70px;
+    }
+
+    .locations-intro {
+        padding: 60px 0;
+    }
+
+    .locations-intro p {
+        font-size: 1.05rem;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+    }
+
+    .location-card img {
+        height: 250px;
+    }
+
+    .location-content {
+        padding: 25px 20px;
+    }
+
+    .location-name {
+        font-size: 1.5rem;
+    }
+
+    .location-description {
+        font-size: 1rem;
+    }
+
+    .photographer-tag {
+        padding: 8px 18px;
+        font-size: 0.85rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        padding: 40px 25px;
+    }
+
+    .stat-icon {
+        font-size: 3.5rem;
+    }
+
+    .stat-number {
+        font-size: 3.5rem;
+    }
+
+    .stat-label {
+        font-size: 1rem;
+    }
+
+    .lightbox-close {
+        top: -45px;
+        font-size: 30px;
+        width: 40px;
+        height: 40px;
+    }
+
+    .lightbox-caption {
+        bottom: -55px;
+        font-size: 1rem;
+    }
+}
+
+/* ========================================
+   PERFORMANCE OPTIMIZATIONS
+   ======================================== */
+
+.location-card,
+.stat-card {
+    will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nature photography collection - Green landscapes, calm moments, and wild beauty captured through two perspectives">
+    <title>Nature Photos - Two Perspectives</title>
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="css/global.css" as="style">
+    <link rel="preload" href="css/collections.css" as="style">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/collections.css">
+</head>
+<body>
+    <!-- Skip to main content -->
+    <a href="#main-content" class="skip-to-main" style="position: absolute; left: -9999px;">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Two Perspectives</h1>
+                <p class="tagline">Two Different Perspectives</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="collections.html" class="active">Collections ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="nature.html">Nature</a></li>
+                        <li><a href="city.html">City</a></li>
+                        <li><a href="architecture.html">Architecture</a></li>
+                        <li><a href="sunset.html">Sunset</a></li>
+                        <li><a href="winter.html">Winter</a></li>
+                        <li><a href="sea.html">Sea & Lake</a></li>
+                        <li><a href="night.html">Night</a></li>
+                        <li><a href="road.html">Road & Motion</a></li>
+                    </ul>
+                </li>
+                <li><a href="gallery.html">All Gallery</a></li>
+                <li><a href="comparison.html">Comparison</a></li>
+                <li><a href="map.html">Map</a></li>
+                <li><a href="journal.html">Journal</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header" role="banner">
+        <div class="hero-content">
+            <h1 class="page-title">Nature Photos</h1>
+            <p class="page-subtitle">Shots capturing every shade of green and calm moments of nature</p>
+        </div>
+        <div class="hero-scroll" aria-hidden="true">
+            <span>Explore Gallery</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Collection Introduction -->
+        <section class="collection-intro">
+            <div class="container">
+                <p>This collection, reflecting nature's fascinating beauty, the harmony of green tones, and the peace of calm moments, consists of shots documenting the love of nature from two different photographers' perspectives.</p>
+            </div>
+        </section>
+
+        <!-- Photo Gallery -->
+        <section class="photo-gallery">
+            <div class="container">
+                <!-- Filter Bar -->
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="emre">Emre</button>
+                    <button class="filter-btn" data-filter="mehmet">Mehmet Akif</button>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="gallery-grid">
+                    <!-- Photo 1 -->
+                    <div class="gallery-item" data-photographer="emre" data-category="nature">
+                        <img src="images/golveagac.jpg" 
+                             alt="Peace by the Lake - Lake and Tree"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Peace by the Lake</h3>
+                                <p class="gallery-meta">Emre • Nature</p>
+                                <p class="gallery-description">A tree standing alone by the calm waters of the lake at the foot of the mountains</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 2 -->
+                    <div class="gallery-item" data-photographer="emre" data-category="nature">
+                        <img src="images/papatyalar.jpg" 
+                             alt="Daisy Field"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Daisy Field</h3>
+                                <p class="gallery-meta">Emre • Nature</p>
+                                <p class="gallery-description">The dance of white and green in an endless daisy field</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 3 -->
+                    <div class="gallery-item" data-photographer="emre" data-category="nature">
+                        <img src="images/ordeklervegol.jpg" 
+                             alt="Life by the Lake - Ducks and Lake"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Life by the Lake</h3>
+                                <p class="gallery-meta">Emre • Nature</p>
+                                <p class="gallery-description">Ducks swimming peacefully by the lake</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 4 -->
+                    <div class="gallery-item" data-photographer="emre" data-category="nature">
+                        <img src="images/bulutlaragacyaprak.jpg" 
+                             alt="Towards the Sky - Clouds Tree Leaf"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Towards the Sky</h3>
+                                <p class="gallery-meta">Emre • Nature</p>
+                                <p class="gallery-description">Sky filtering through the leaves</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 5 -->
+                    <div class="gallery-item" data-photographer="mehmet" data-category="nature">
+                        <img src="images/g.jpg" 
+                             alt="Shadow of the Mountains - Mountain Landscape"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Shadow of the Mountains</h3>
+                                <p class="gallery-meta">Mehmet Akif • Nature</p>
+                                <p class="gallery-description">Mountain silhouettes under dramatic clouds</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 6 -->
+                    <div class="gallery-item" data-photographer="mehmet" data-category="nature">
+                        <img src="images/m.jpg" 
+                             alt="Black Sea Coasts - Nature and Clouds"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Black Sea Coasts</h3>
+                                <p class="gallery-meta">Mehmet Akif • Nature</p>
+                                <p class="gallery-description">Harmony of sea, mountains and clouds</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 7 -->
+                    <div class="gallery-item" data-photographer="mehmet" data-category="nature">
+                        <img src="images/manzara.jpg" 
+                             alt="City and Nature - Panoramic Landscape"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>City and Nature</h3>
+                                <p class="gallery-meta">Mehmet Akif • Nature</p>
+                                <p class="gallery-description">City landscape within the greenery</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Photo 8 -->
+                    <div class="gallery-item" data-photographer="mehmet" data-category="nature">
+                        <img src="images/huzur.jpg" 
+                             alt="Peaceful Landscape - Peace"
+                             loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Peaceful Landscape</h3>
+                                <p class="gallery-meta">Mehmet Akif • Nature</p>
+                                <p class="gallery-description">Cloudy sky and green hills</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Two Perspectives</h3>
+                    <p>Web Design Final Project</p>
+                    <p>&copy; 2025 Emre & Mehmet Akif Tutal</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Collections</h4>
+                    <ul>
+                        <li><a href="nature.html">Nature</a></li>
+                        <li><a href="city.html">City</a></li>
+                        <li><a href="architecture.html">Architecture</a></li>
+                        <li><a href="sunset.html">Sunset</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="journal.html">Project Journal</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/lightbox.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

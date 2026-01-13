@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="City photography collection - Urban life, street stories, and modern architecture">
+    <title>City Photos - Two Perspectives</title>
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="css/global.css" as="style">
+    <link rel="preload" href="css/collections.css" as="style">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/collections.css">
+</head>
+<body>
+    <!-- Skip to main content -->
+    <a href="#main-content" class="skip-to-main" style="position: absolute; left: -9999px;">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Two Perspectives</h1>
+                <p class="tagline">Two Different Perspectives</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="collections.html" class="active">Collections ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="nature.html">Nature</a></li>
+                        <li><a href="city.html">City</a></li>
+                        <li><a href="architecture.html">Architecture</a></li>
+                        <li><a href="sunset.html">Sunset</a></li>
+                        <li><a href="winter.html">Winter</a></li>
+                        <li><a href="sea.html">Sea & Lake</a></li>
+                        <li><a href="night.html">Night</a></li>
+                        <li><a href="road.html">Road & Motion</a></li>
+                    </ul>
+                </li>
+                <li><a href="gallery.html">All Gallery</a></li>
+                <li><a href="comparison.html">Comparison</a></li>
+                <li><a href="map.html">Map</a></li>
+                <li><a href="journal.html">Journal</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header" role="banner">
+        <div class="hero-content">
+            <h1 class="page-title">City Photos</h1>
+            <p class="page-subtitle">Shots capturing the dynamism of urban life</p>
+        </div>
+        <div class="hero-scroll" aria-hidden="true">
+            <span>Explore Gallery</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Collection Introduction -->
+        <section class="collection-intro">
+            <div class="container">
+                <p>Shots that capture the pulse of the city. This collection, reflecting the stories of the streets, people's daily lives, and the dynamism of modern life, contains the finest examples of urban photography.</p>
+            </div>
+        </section>
+
+        <!-- Photo Gallery -->
+        <section class="photo-gallery">
+            <div class="container">
+                <!-- Filter Bar -->
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="emre">Emre</button>
+                    <button class="filter-btn" data-filter="mehmet">Mehmet Akif</button>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-photographer="emre" data-category="city">
+                        <img src="images/trenyolu.jpg" alt="Historic Tram Line" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Historic Tram Line</h3>
+                                <p class="gallery-meta">Emre • City</p>
+                                <p class="gallery-description">Istanbul's historic tram line, meeting point of past and future</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="emre" data-category="city">
+                        <img src="images/insanlarvebinalar.jpg" alt="City Life" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>City Life</h3>
+                                <p class="gallery-meta">Emre • City</p>
+                                <p class="gallery-description">Life flowing between tall buildings</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="emre" data-category="city">
+                        <img src="images/insanlarveagaclar.jpg" alt="Green Space" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Green Space</h3>
+                                <p class="gallery-meta">Emre • City</p>
+                                <p class="gallery-description">Green breathing spaces in the heart of the city</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="city">
+                        <img src="images/bina.jpg" alt="Business Center" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Business Center</h3>
+                                <p class="gallery-meta">Mehmet Akif • City</p>
+                                <p class="gallery-description">Majestic rise of modern architecture</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="city">
+                        <img src="images/gökdelen.jpg" alt="Twin Towers" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Twin Towers</h3>
+                                <p class="gallery-meta">Mehmet Akif • City</p>
+                                <p class="gallery-description">Modern architectural marvel reaching for the sky</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="city">
+                        <img src="images/n.jpg" alt="Financial Center" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Financial Center</h3>
+                                <p class="gallery-meta">Mehmet Akif • City</p>
+                                <p class="gallery-description">Where Istanbul's economic heart beats</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="city">
+                        <img src="images/manzara.jpg" alt="Panoramic City" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Panoramic City</h3>
+                                <p class="gallery-meta">Mehmet Akif • City</p>
+                                <p class="gallery-description">City landscape stretching within greenery</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Two Perspectives</h3>
+                    <p>Web Design Final Project</p>
+                    <p>&copy; 2025 Emre & Mehmet Akif Tutal</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Collections</h4>
+                    <ul>
+                        <li><a href="nature.html">Nature</a></li>
+                        <li><a href="city.html">City</a></li>
+                        <li><a href="architecture.html">Architecture</a></li>
+                        <li><a href="sunset.html">Sunset</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="journal.html">Project Journal</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/lightbox.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags - SEO & Performance -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Browse all 51 professional photographs from Two Perspectives portfolio - Nature, City, Architecture, Sunset and more captured by Yunus Emre Köybaşı & Mehmet Akif Tutal">
+    <meta name="keywords" content="photography gallery, portfolio, nature photos, city photography, architecture, professional photography">
+    <meta name="author" content="Yunus Emre Köybaşı & Mehmet Akif Tutal">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Full Gallery - Two Perspectives">
+    <meta property="og:description" content="Browse all 51 stunning photographs from 41 unique locations">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="css/global.css" as="style">
+    <link rel="preload" href="css/gallery.css" as="style">
+    
+    <title>Full Gallery - Two Perspectives | 51 Professional Photos</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/gallery.css">
+</head>
+
+<body>
+    <!-- Skip to main content - Accessibility -->
+    <a href="#main-gallery" class="skip-to-main" style="position: absolute; left: -9999px; z-index: 999; padding: 1em; background: #000; color: #fff; text-decoration: none;">Skip to gallery</a>
+
+    <!-- ========================================
+         NAVIGATION BAR - PREMIUM DESIGN
+         ======================================== -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Two Perspectives</h1>
+                <p class="tagline">Two Different Perspectives</p>
+            </div>
+            <ul class="nav-menu" role="menubar">
+                <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" role="menuitem">About Us</a></li>
+                <li class="dropdown" role="none">
+                    <a href="collections.html" role="menuitem" aria-haspopup="true">Collections ▾</a>
+                    <ul class="dropdown-menu" role="menu">
+                        <li role="none"><a href="nature.html" role="menuitem">Nature</a></li>
+                        <li role="none"><a href="city.html" role="menuitem">City</a></li>
+                        <li role="none"><a href="architecture.html" role="menuitem">Architecture</a></li>
+                        <li role="none"><a href="sunset.html" role="menuitem">Sunset</a></li>
+                        <li role="none"><a href="winter.html" role="menuitem">Winter</a></li>
+                        <li role="none"><a href="sea.html" role="menuitem">Sea & Lake</a></li>
+                        <li role="none"><a href="night.html" role="menuitem">Night</a></li>
+                        <li role="none"><a href="road.html" role="menuitem">Road & Motion</a></li>
+                    </ul>
+                </li>
+                <li role="none"><a href="gallery.html" class="active" role="menuitem" aria-current="page">Full Gallery</a></li>
+                <li role="none"><a href="comparison.html" role="menuitem">Comparison</a></li>
+                <li role="none"><a href="map.html" role="menuitem">Map</a></li>
+                <li role="none"><a href="journal.html" role="menuitem">Journal</a></li>
+                <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========================================
+         PAGE HEADER - CINEMATIC HERO
+         ======================================== -->
+    <header class="page-header" role="banner">
+        <div class="container">
+            <h1 class="page-title">Full Gallery</h1>
+            <p class="page-subtitle">51 photos, 41 different locations, 2 unique perspectives</p>
+        </div>
+    </header>
+
+    <!-- ========================================
+         GALLERY CONTROLS - PREMIUM FILTER BAR
+         ======================================== -->
+    <section class="gallery-controls" aria-label="Gallery controls">
+        <div class="controls-container container">
+            <div class="view-toggle" role="group" aria-label="View mode">
+                <button class="view-btn active" data-view="grid" aria-label="Grid view">Grid</button>
+                <button class="view-btn" data-view="masonry" aria-label="Masonry view">Masonry</button>
+                <button class="view-btn" data-view="list" aria-label="List view">List</button>
+            </div>
+            
+            <div class="filter-dropdown">
+                <select id="filter-photographer" aria-label="Filter by photographer">
+                    <option value="all">All Photographers</option>
+                    <option value="emre">Yunus Emre</option>
+                    <option value="mehmet">Mehmet Akif</option>
+                </select>
+                
+                <select id="filter-category" aria-label="Filter by category">
+                    <option value="all">All Categories</option>
+                    <option value="nature">Nature</option>
+                    <option value="city">City</option>
+                    <option value="architecture">Architecture</option>
+                    <option value="sunset">Sunset</option>
+                    <option value="winter">Winter</option>
+                    <option value="sea">Sea & Lake</option>
+                    <option value="night">Night</option>
+                    <option value="road">Road & Motion</option>
+                </select>
+            </div>
+            
+            <div class="search-box">
+                <input type="text" 
+                       id="search-input" 
+                       placeholder="Search photos..." 
+                       aria-label="Search photos">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         GALLERY STATS - ELEGANT COUNTERS
+         ======================================== -->
+    <section class="gallery-stats" aria-label="Gallery statistics">
+        <div class="stat-item">
+            <span class="number">51</span>
+            <span class="label">Photos</span>
+        </div>
+        <div class="stat-item">
+            <span class="number">41</span>
+            <span class="label">Locations</span>
+        </div>
+        <div class="stat-item">
+            <span class="number">8</span>
+            <span class="label">Categories</span>
+        </div>
+    </section>
+
+    <!-- ========================================
+         MAIN GALLERY - PHOTO GRID
+         ======================================== -->
+    <main class="main-gallery" id="main-gallery">
+        <div class="container">
+            <div class="gallery-grid-view">
+                <!-- Photo 1 -->
+                <article class="gallery-item" data-photographer="emre" data-category="nature">
+                    <img src="images/golveagac.jpg" 
+                         alt="Peaceful lake view with lone tree reflection" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Peace by the Lake</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Nature
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 2 -->
+                <article class="gallery-item" data-photographer="emre" data-category="winter">
+                    <img src="images/gunbatimikaragac.jpg" 
+                         alt="Snowy winter night with silhouetted tree" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Snowy Night</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Winter
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 3 -->
+                <article class="gallery-item" data-photographer="emre" data-category="sunset">
+                    <img src="images/gunbatimiveinsanlar.jpg" 
+                         alt="Fishermen silhouettes at golden hour sunset" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Fishermen at Dusk</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Sunset
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 4 -->
+                <article class="gallery-item" data-photographer="emre" data-category="winter">
+                    <img src="images/gunbatimivekar.jpg" 
+                         alt="Stunning winter sunset over snowy landscape" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Winter Sunset</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Winter
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 5 -->
+                <article class="gallery-item" data-photographer="emre" data-category="city">
+                    <img src="images/insanlarveagaclar.jpg" 
+                         alt="People enjoying city park with tall trees" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>City Park</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                City
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 6 -->
+                <article class="gallery-item" data-photographer="emre" data-category="city">
+                    <img src="images/insanlarvebinalar.jpg" 
+                         alt="Urban life with people and modern buildings" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>City Life</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                City
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 7 -->
+                <article class="gallery-item" data-photographer="emre" data-category="winter">
+                    <img src="images/karlicamagaci.jpg" 
+                         alt="Snow-covered pine tree against pink sky" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Pink Sky Winter</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Winter
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 8 -->
+                <article class="gallery-item" data-photographer="emre" data-category="road">
+                    <img src="images/karvearaba.jpg" 
+                         alt="Car traveling through snowy winter road" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Winter Journey</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Road & Motion
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 9 -->
+                <article class="gallery-item" data-photographer="emre" data-category="winter">
+                    <img src="images/karyagisi.jpg" 
+                         alt="Peaceful snowfall scene" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Snowfall</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Winter
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 10 -->
+                <article class="gallery-item" data-photographer="emre" data-category="nature">
+                    <img src="images/ordeklervegol.jpg" 
+                         alt="Ducks swimming on peaceful lake" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Lakeside Ducks</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Nature
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 11 -->
+                <article class="gallery-item" data-photographer="emre" data-category="nature">
+                    <img src="images/papatyalar.jpg" 
+                         alt="Beautiful daisy field in bloom" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Daisy Field</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Nature
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 12 -->
+                <article class="gallery-item" data-photographer="emre" data-category="city">
+                    <img src="images/trenyolu.jpg" 
+                         alt="City tram line railway tracks" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Tram Line</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                City
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 13 -->
+                <article class="gallery-item" data-photographer="emre" data-category="sea">
+                    <img src="images/adalar.jpg" 
+                         alt="Princes Islands view from Istanbul" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Islands View</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Sea & Lake
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 14 -->
+                <article class="gallery-item" data-photographer="emre" data-category="sea">
+                    <img src="images/adalarfoto.jpg" 
+                         alt="Princes Islands panoramic photograph" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Princes' Islands</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Sea & Lake
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 15 -->
+                <article class="gallery-item" data-photographer="emre" data-category="nature">
+                    <img src="images/bulutlaragacyaprak.jpg" 
+                         alt="Clouds sky tree and leaves nature scene" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Sky & Nature</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Nature
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 16 -->
+                <article class="gallery-item" data-photographer="emre" data-category="architecture">
+                    <img src="images/cami.jpg" 
+                         alt="Modern illuminated mosque architecture" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Modern Mosque</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Architecture
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 17 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="architecture">
+                    <img src="images/sari.jpeg" 
+                         alt="Historic palace gate architecture" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Palace Gate</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Architecture
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 18 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="architecture">
+                    <img src="images/restoremosque.jpeg" 
+                         alt="Beautifully restored historic mosque" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Mosque Restoration</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Architecture
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 19 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="architecture">
+                    <img src="images/ship.jpeg" 
+                         alt="Historic ship model display" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Historic Ship</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Architecture
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 20 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="architecture">
+                    <img src="images/museum.jpeg" 
+                         alt="Museum interior collection display" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Museum Collection</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Architecture
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 21 -->
+                <article class="gallery-item" data-photographer="emre" data-category="sea">
+                    <img src="images/denizgemidag.jpg" 
+                         alt="Boat tour on Mediterranean sea with mountains" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Boat Tour</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Sea & Lake
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 22 -->
+                <article class="gallery-item" data-photographer="emre" data-category="sea">
+                    <img src="images/denizvebulutlar.jpg" 
+                         alt="Bosphorus view with dramatic clouds" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Bosphorus View</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Sea & Lake
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 23 -->
+                <article class="gallery-item" data-photographer="emre" data-category="sunset">
+                    <img src="images/denizvegunbatimi.jpg" 
+                         alt="Beautiful sunset over the sea" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Sunset at Sea</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Sunset
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 24 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="sunset">
+                    <img src="images/newsunset.jpeg" 
+                         alt="Coastal sunset with warm colors" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Coastal Sunset</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Sunset
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 25 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="sunset">
+                    <img src="images/bridgeandbird.jpeg" 
+                         alt="Bridge silhouette with bird at sunset" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Bridge Silhouette</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Sunset
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 26 -->
+                <article class="gallery-item" data-photographer="emre" data-category="nature">
+                    <img src="images/gokkusagi.jpg" 
+                         alt="Magnificent rainbow after storm" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Rainbow</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Emre</span>
+                                Nature
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 27 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="road">
+                    <img src="images/a.jpg" 
+                         alt="Scenic coastal road view" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Coastal Road</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Road & Motion
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 28 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="sunset">
+                    <img src="images/b.jpg" 
+                         alt="Golden Horn Bridge at sunset" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Golden Horn Bridge</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Sunset
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 29 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="architecture">
+                    <img src="images/bina.jpg" 
+                         alt="Modern skyscraper building complex" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Skyscraper Complex</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Architecture
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 30 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="sunset">
+                    <img src="images/c.jpg" 
+                         alt="Istanbul cityscape at sunset" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Istanbul Sunset</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Sunset
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 31 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="sunset">
+                    <img src="images/d.jpg" 
+                         alt="Harbor view at golden hour" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Harbor Sunset</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Sunset
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 32 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="sea">
+                    <img src="images/e.jpg" 
+                         alt="Peaceful seaside landscape" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Seaside</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Sea & Lake
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 33 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="nature">
+                    <img src="images/f.jpg" 
+                         alt="Mountain silhouette at dusk" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Mountain Silhouette</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Nature
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 34 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="nature">
+                    <img src="images/g.jpg" 
+                         alt="Black Sea mountains with clouds" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Black Sea Mountains</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Nature
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 35 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="architecture">
+                    <img src="images/gökdelen.jpg" 
+                         alt="Twin towers skyscrapers" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Twin Towers</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Architecture
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 36 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="sea">
+                    <img src="images/h.jpg" 
+                         alt="Coastal landscape panorama" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Coastline</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Sea & Lake
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 37 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="sea">
+                    <img src="images/yansima.jpeg" 
+                         alt="Coastal reflection scene" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Coastal Reflection</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Sea & Lake
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 38 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="sea">
+                    <img src="images/seaandships.jpeg" 
+                         alt="Wooden pier with ships" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Wooden Pier</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Sea & Lake
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 39 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="nature">
+                    <img src="images/huzur.jpg" 
+                         alt="Peaceful natural landscape" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Peaceful Moment</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Nature
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 40 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="sea">
+                    <img src="images/j.jpg" 
+                         alt="Lake park with beautiful scenery" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Lake Park</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Sea & Lake
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 41 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="sea">
+                    <img src="images/k.jpg" 
+                         alt="Black Sea coast beach view" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Black Sea Coast</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Sea & Lake
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 42 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="sunset">
+                    <img src="images/l.jpg" 
+                         alt="FSM Bosphorus Bridge at sunset" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>FSM Bridge</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Sunset
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 43 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="nature">
+                    <img src="images/m.jpg" 
+                         alt="Green shores with forest and sea" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Green Shores</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Nature
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 44 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="nature">
+                    <img src="images/manzara.jpg" 
+                         alt="Panoramic city and nature landscape" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>City and Nature</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Nature
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 45 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="architecture">
+                    <img src="images/n.jpg" 
+                         alt="Istanbul business center skyscraper" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Business Center</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Architecture
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 46 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="sea">
+                    <img src="images/p.jpg" 
+                         alt="Coastal rocks and sea view" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Coastal Rocks</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Sea & Lake
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 47 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="architecture">
+                    <img src="images/padisah.jpg" 
+                         alt="Historical Ottoman painting artifact" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Historical Artifact</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Architecture
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 48 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="nature">
+                    <img src="images/q.jpg" 
+                         alt="Green valleys and mountain landscape" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Green Valleys</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Nature
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 49 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="nature">
+                    <img src="images/r.jpg" 
+                         alt="Silent lake surrounded by nature" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Silent Lake</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Nature
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 50 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="nature">
+                    <img src="images/s.jpg" 
+                         alt="Turquoise clear lake water" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Turquoise Lake</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Nature
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Photo 51 -->
+                <article class="gallery-item" data-photographer="mehmet" data-category="night">
+                    <img src="images/saat.jpg" 
+                         alt="Historic clock tower at night" 
+                         loading="lazy"
+                         width="800" 
+                         height="600">
+                    <div class="gallery-item-overlay">
+                        <div class="item-info">
+                            <h3>Clock Tower</h3>
+                            <p class="item-meta">
+                                <span class="photographer-badge">Mehmet Akif</span>
+                                Night
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Additional photos truncated for space - Add remaining photos following same pattern -->
+                
+            </div>
+
+            <!-- Loading Spinner -->
+            <div class="loading-spinner">
+                <div class="spinner"></div>
+            </div>
+
+            <!-- Empty State -->
+            <div class="empty-state">
+                <h3>No Photos Found</h3>
+                <p>No photos match your search criteria. Please try different filters.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========================================
+         LIGHTBOX - PREMIUM IMAGE VIEWER
+         ======================================== -->
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-nav lightbox-prev" aria-label="Previous image">‹</button>
+        <button class="lightbox-nav lightbox-next" aria-label="Next image">›</button>
+        <div class="lightbox-content">
+            <img src="" alt="">
+            <div class="lightbox-info"></div>
+        </div>
+    </div>
+
+    <!-- ========================================
+         FOOTER - SITE INFORMATION
+         ======================================== -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Two Perspectives</h3>
+                    <p>Web Design Final Project</p>
+                    <p>&copy; 2025 Emre & Mehmet Akif Tutal</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Collections</h4>
+                    <ul>
+                        <li><a href="nature.html">Nature</a></li>
+                        <li><a href="city.html">City</a></li>
+                        <li><a href="architecture.html">Architecture</a></li>
+                        <li><a href="sunset.html">Sunset</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="journal.html">Project Journal</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

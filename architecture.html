@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecture Photos - Two Perspectives</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/collections.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Two Perspectives</h1>
+                <p class="tagline">Two Different Perspectives</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="collections.html" class="active">Collections ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="nature.html">Nature</a></li>
+                        <li><a href="city.html">City</a></li>
+                        <li><a href="architecture.html">Architecture</a></li>
+                        <li><a href="sunset.html">Sunset</a></li>
+                        <li><a href="winter.html">Winter</a></li>
+                        <li><a href="sea.html">Sea & Lake</a></li>
+                        <li><a href="night.html">Night</a></li>
+                        <li><a href="road.html">Road & Motion</a></li>
+                    </ul>
+                </li>
+                <li><a href="gallery.html">All Gallery</a></li>
+                <li><a href="comparison.html">Comparison</a></li>
+                <li><a href="map.html">Map</a></li>
+                <li><a href="journal.html">Journal</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 class="page-title">Architecture Photos</h1>
+            <p class="page-subtitle">Aesthetic touches of the human hand</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="collection-intro">
+            <div class="container">
+                <p>From historical structures to modern skyscrapers, religious buildings to art galleries, the finest examples of architectural diversity. Every building tells a story, every detail is a work of art.</p>
+            </div>
+        </section>
+
+        <section class="photo-gallery">
+            <div class="container">
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="emre">Emre</button>
+                    <button class="filter-btn" data-filter="mehmet">Mehmet Akif</button>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-photographer="emre" data-category="architecture">
+                        <img src="images/cami.jpg" alt="Modern Mosque">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Modern Place of Worship</h3>
+                                <p class="gallery-meta">Emre • Architecture</p>
+                                <p class="gallery-description">Magnificent combination of traditional and modern architecture</p>
+                                <button class="btn-details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="photo-details hidden">
+                            <p><strong>Location:</strong> Istanbul</p>
+                            <p><strong>Date:</strong> 2024</p>
+                            <p>Majestic appearance of the golden dome at night</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="emre" data-category="architecture">
+                        <img src="images/sari.jpeg" alt="Historical Building">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Ottoman Heritage</h3>
+                                <p class="gallery-meta">Emre • Architecture</p>
+                                <p class="gallery-description">Magnificent structure preserving historical texture</p>
+                                <button class="btn-details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="photo-details hidden">
+                            <p><strong>Location:</strong> Istanbul Historical Peninsula</p>
+                            <p><strong>Date:</strong> 2024</p>
+                            <p>Historical building standing out with its yellow color</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="architecture">
+                        <img src="images/sinagog.jpg" alt="Church">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Gothic Architecture</h3>
+                                <p class="gallery-meta">Mehmet Akif • Architecture</p>
+                                <p class="gallery-description">Majestic church architecture</p>
+                                <button class="btn-details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="photo-details hidden">
+                            <p><strong>Location:</strong> Istanbul</p>
+                            <p><strong>Date:</strong> 2024</p>
+                            <p>Magnificent example of neo-gothic style</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="architecture">
+                        <img src="images/saat.jpg" alt="Clock Tower">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Clock Tower</h3>
+                                <p class="gallery-meta">Mehmet Akif • Architecture</p>
+                                <p class="gallery-description">Historical tower illuminated in the darkness of night</p>
+                                <button class="btn-details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="photo-details hidden">
+                            <p><strong>Location:</strong> Aksaray</p>
+                            <p><strong>Date:</strong> 2024</p>
+                            <p>Clock tower that has become a symbol of the city</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="architecture">
+                        <img src="images/sanat.jpg" alt="Museum">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Art Gallery</h3>
+                                <p class="gallery-meta">Mehmet Akif • Architecture</p>
+                                <p class="gallery-description">Museum interior where historical artifacts are exhibited</p>
+                                <button class="btn-details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="photo-details hidden">
+                            <p><strong>Location:</strong> Museum</p>
+                            <p><strong>Date:</strong> 2024</p>
+                            <p>Gallery displaying classical Ottoman portraits</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="architecture">
+    <img src="images/restoremosque.jpeg" alt="Restored Mosque">
+    <div class="gallery-overlay">
+        <div class="gallery-info">
+            <h3>Restored Mosque</h3>
+            <p class="gallery-meta">Mehmet Akif • Architecture</p>
+            <p class="gallery-description">Historic mosque under restoration with scaffolding</p>
+            <button class="btn-details">View Details</button>
+        </div>
+    </div>
+    <div class="photo-details hidden">
+        <p><strong>Location:</strong> Edirne</p>
+        <p><strong>Date:</strong> 2024</p>
+        <p>Selimiye Mosque during restoration works</p>
+    </div>
+</div>
+
+<div class="gallery-item" data-photographer="mehmet" data-category="architecture">
+    <img src="images/ship.jpeg" alt="Ship Model">
+    <div class="gallery-overlay">
+        <div class="gallery-info">
+            <h3>Historic Ship Model</h3>
+            <p class="gallery-meta">Mehmet Akif • Architecture</p>
+            <p class="gallery-description">Detailed Ottoman-era ship model in museum</p>
+            <button class="btn-details">View Details</button>
+        </div>
+    </div>
+    <div class="photo-details hidden">
+        <p><strong>Location:</strong> Naval Museum</p>
+        <p><strong>Date:</strong> 2024</p>
+        <p>Meticulously crafted historical naval vessel</p>
+    </div>
+</div>
+
+<div class="gallery-item" data-photographer="mehmet" data-category="architecture">
+    <img src="images/museum.jpeg" alt="Museum Display">
+    <div class="gallery-overlay">
+        <div class="gallery-info">
+            <h3>Museum Collection</h3>
+            <p class="gallery-meta">Mehmet Akif • Architecture</p>
+            <p class="gallery-description">Historical maritime artifacts and instruments</p>
+            <button class="btn-details">View Details</button>
+        </div>
+    </div>
+    <div class="photo-details hidden">
+        <p><strong>Location:</strong> Maritime Museum</p>
+        <p><strong>Date:</strong> 2024</p>
+        <p>Collection of naval navigation instruments</p>
+    </div>
+</div>
+
+                    <div class="gallery-item" data-photographer="mehmet" data-category="architecture">
+                        <img src="images/padisah.jpg" alt="Historical Portrait">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <h3>Ottoman Portrait</h3>
+                                <p class="gallery-meta">Mehmet Akif • Architecture</p>
+                                <p class="gallery-description">Artistic interpretation of a historical figure</p>
+                                <button class="btn-details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="photo-details hidden">
+                            <p><strong>Location:</strong> Palace Museum</p>
+                            <p><strong>Date:</strong> 2024</p>
+                            <p>Valuable portrait from the Ottoman period</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Two Perspectives</h3>
+                    <p>Web Design Final Project</p>
+                    <p>© 2025 Emre & Mehmet Akif Tutal</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Collections</h4>
+                    <ul>
+                        <li><a href="nature.html">Nature</a></li>
+                        <li><a href="city.html">City</a></li>
+                        <li><a href="architecture.html">Architecture</a></li>
+                        <li><a href="sunset.html">Sunset</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="journal.html">Project Journal</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+        <script src="js/lightbox.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
